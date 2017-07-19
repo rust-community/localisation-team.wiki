@@ -14,3 +14,5 @@ These are proposed:
 - Tools: improving l10n support for tools such as cargo, rustdoc, mdbook, clippy, etc.
 - Libraries: fostering the crate ecosystem to have high quality l10n crates available for developers
 - Core: implement core l10n facilities and i18n of the compiler error messages
+
+In each subteam there will be projects for each specific language.
